@@ -1,0 +1,19 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "connecti5",
+  "description": "The Connecti5 plugin for Claude.",
+  "owner": {
+    "name": "Thinktanker",
+    "url": "https://thinktanker.com/"
+  },
+  "plugins": [
+    {
+      "name": "connecti5",
+      "displayName": "Connecti5",
+      "description": "Search and manage your own Connecti5 professional network from Claude: ask who you know, find contacts by name, category or location, and manage meetings and notes.",
+      "source": "./",
+      "category": "productivity",
+      "homepage": "https://connecti5.com/"
+    }
+  ]
+}

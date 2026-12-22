@@ -1,0 +1,15 @@
+name: Feature request
+description: Suggest an improvement to the plugin.
+title: "[Idea]: "
+body:
+  - type: textarea
+    id: need
+    attributes:
+      label: What would you like to do?
+      description: Issues are public. Leave out personal data.
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: How could the plugin help?

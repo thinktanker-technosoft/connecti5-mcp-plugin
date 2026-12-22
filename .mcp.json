@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "connecti5": {
+      "type": "http",
+      "url": "https://app.connecti5.com/api/mcp"
+    }
+  }
+}
