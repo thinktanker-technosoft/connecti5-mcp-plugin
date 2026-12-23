@@ -19,7 +19,7 @@ Connecti5 helps you keep and use your professional network. This plugin connects
 ## What you can do
 
 - **Search your network:** ask who you know in plain language, or find contacts by name, company, category, tag, city or distance.
-- **Prepare for a meeting:** get a short brief with the meeting details, who you are meeting, your past notes and suggested talking points. You can also ask for a draft elevator pitch.
+- **Prepare for a meeting:** get a short brief with the meeting details, who you are meeting, your past notes and suggested talking points. You can also ask for a draft elevator pitch, which is written by Google Gemini, not by Claude.
 - **Save contacts and notes:** add or update contacts, log notes, and schedule or cancel meetings. Claude shows you each change and asks before saving it.
 
 ## Install
@@ -66,6 +66,17 @@ Claude picks the right skill from what you ask.
 | Notes | `list_notes`, `get_note`, `create_note`, `delete_note` |
 | Meetings | `list_meetings`, `get_meeting`, `create_meeting`, `cancel_meeting`, `generate_elevator_pitch` |
 
+## Other AI models used
+
+Some Connecti5 tools use an AI model other than Claude:
+
+| Feature | Who runs the AI model | What it does | What it receives |
+| - | - | - | - |
+| Elevator pitch (`generate_elevator_pitch`) | **Google** (Gemini) | Writes the pitch text you read | The business name, description, audience and other details given for the pitch |
+| Network search (`ask_my_network`) | **Google** (Gemini), **Groq**, or a model hosted by Connecti5, depending on the service's configuration | Interprets your question and ranks matching contacts. It returns contacts from your own network, not AI-written text | Your question and details of contacts that may match |
+
+Claude writes everything else, including meeting briefs and talking points.
+
 ## Sign-in and permissions
 
 - You sign in to Connecti5 through OAuth. The plugin contains no passwords, keys or tokens.
@@ -76,7 +87,7 @@ Claude picks the right skill from what you ask.
 
 - The plugin runs no code on your device and stores nothing itself. It contains only instructions for Claude and the address of the Connecti5 connector.
 - Requests go only to `https://app.connecti5.com/api/mcp`, signed in as you. Only data from your own account is returned.
-- Connecti5 processes your requests to answer them. Network search and elevator pitches use AI service providers that work for Connecti5.
+- Connecti5 processes your requests to answer them. Elevator pitches are written by Google Gemini, and network search also uses AI models. See [Other AI models used](#other-ai-models-used).
 - Scheduling a meeting emails an invitation to the person you invite, and cancelling one can notify them.
 - Contacts, meetings and notes you create are stored in your Connecti5 account until you delete them.
 

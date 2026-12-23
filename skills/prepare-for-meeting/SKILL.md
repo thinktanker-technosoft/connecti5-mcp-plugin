@@ -1,6 +1,6 @@
 ---
 name: prepare-for-meeting
-description: Prepare a short brief for a Connecti5 meeting. Use when the user has an upcoming meeting, asks what meetings they have, wants to prep for or be briefed on someone they are about to meet, or needs an elevator pitch for the meeting.
+description: Prepare a short brief for a Connecti5 meeting. Use when the user has an upcoming meeting, asks what meetings they have, wants to prep for or be briefed on someone they are about to meet, or needs an elevator pitch for the meeting. Elevator pitches are written by another AI model, Google Gemini, run by Google.
 ---
 
 # Prepare for a meeting
@@ -28,7 +28,9 @@ Label talking points as suggestions. If there are no notes, say so and don't imp
 
 ## Elevator pitch (only if the user wants one)
 
-Call `generate_elevator_pitch` with the user's business name and the pitch type that fits. Ask for the business name if you don't know it. The result is a draft and is not saved.
+Call `generate_elevator_pitch` with the user's business name, a short description of what the business does, and the pitch type that fits. Ask for the name or description if you don't know it. The result is a draft and is not saved.
+
+Google Gemini writes the pitch, using the details you pass. Tell the user this when you show the result, and pass only details about the user's own business, not about their contacts.
 
 ## Rules
 
