@@ -1,8 +1,12 @@
 # Changelog
 
+## 1.0.3
+
+- Shortens the README
+
 ## 1.0.2
 
-- Simplifies the setup and contribution guides
+- Simplifies the documentation
 
 ## 1.0.1
 

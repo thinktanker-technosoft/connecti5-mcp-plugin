@@ -6,7 +6,7 @@
 
 **Search your professional network, prepare for meetings, and save contacts and notes, all from Claude.**
 
-[Website](https://connecti5.com/) · [Get started](#get-started) · [Skills](#skills) · [Privacy](#data-and-privacy) · [Support](#support)
+[Website](https://connecti5.com/) · [Skills](#skills) · [Privacy](#data-and-privacy) · [Support](#support)
 
 </div>
 
@@ -19,14 +19,6 @@ Connecti5 helps you keep and use your professional network. This plugin connects
 - **Search your network:** ask who you know in plain language, or find contacts by name, company, category, tag, city or distance.
 - **Prepare for a meeting:** get a short brief with the meeting details, who you are meeting, your past notes and suggested talking points. You can also ask for a draft elevator pitch, which is written by Google Gemini, not by Claude.
 - **Save contacts and notes:** add or update contacts, log notes, and schedule or cancel meetings. Claude shows you each change and asks before saving it.
-
-## Get started
-
-You need an existing [Connecti5](https://connecti5.com/) account.
-
-1. Find Connecti5 in Claude's plugin directory and add it.
-2. On the plugin's page, connect the Connecti5 connector.
-3. Sign in with your Connecti5 email and the 6-digit code sent to you.
 
 ## Skills
 
@@ -60,6 +52,7 @@ Claude writes everything else, including meeting briefs and talking points.
 
 ## Sign-in and permissions
 
+- You need an existing [Connecti5](https://connecti5.com/) account. Sign-in uses your Connecti5 email and a 6-digit code sent to you.
 - You sign in to Connecti5 through OAuth. The plugin contains no sign-in details.
 - Claude works as you, and only with data from your own account.
 - Every change is previewed first. Nothing is saved until you approve it, and deletions need an explicit yes.
@@ -78,7 +71,7 @@ Read the [privacy policy](https://connecti5.com/privacy-policy) and the [terms](
 
 | Problem | What to do |
 | - | - |
-| Claude says the Connecti5 tools aren't available | Connect the Connecti5 connector and sign in, then ask again. |
+| Claude says the Connecti5 tools aren't available | Check that you are signed in to Connecti5, then ask again. |
 | The sign-in code doesn't arrive | Check your spam folder, and check that you used your Connecti5 account's email. |
 | An approval has expired | Approvals last five minutes. Ask Claude to prepare the change again. |
 
