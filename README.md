@@ -6,9 +6,7 @@
 
 **Search your professional network, prepare for meetings, and save contacts and notes, all from Claude.**
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-0C3762)](LICENSE) [![Model Context Protocol](https://img.shields.io/badge/Model_Context_Protocol-compatible-0C3762?logo=modelcontextprotocol&logoColor=white)](https://modelcontextprotocol.io) [![Sign-in: OAuth](https://img.shields.io/badge/Sign--in-OAuth-F16C20)](#sign-in-and-permissions)
-
-[Website](https://connecti5.com/) · [Install](#install) · [Skills](#skills) · [Privacy](#data-and-privacy) · [Support](#support)
+[Website](https://connecti5.com/) · [Get started](#get-started) · [Skills](#skills) · [Privacy](#data-and-privacy) · [Support](#support)
 
 </div>
 
@@ -22,28 +20,11 @@ Connecti5 helps you keep and use your professional network. This plugin connects
 - **Prepare for a meeting:** get a short brief with the meeting details, who you are meeting, your past notes and suggested talking points. You can also ask for a draft elevator pitch, which is written by Google Gemini, not by Claude.
 - **Save contacts and notes:** add or update contacts, log notes, and schedule or cancel meetings. Claude shows you each change and asks before saving it.
 
-## Install
+## Get started
 
 You need an existing [Connecti5](https://connecti5.com/) account.
 
-### Claude Code
-
-```text
-/plugin install connecti5 --marketplace techadmin-thinktanker/connecti5-mcp-plugin
-```
-
-If your version of Claude Code doesn't support that command, add the marketplace first:
-
-```text
-/plugin marketplace add techadmin-thinktanker/connecti5-mcp-plugin
-/plugin install connecti5@connecti5
-```
-
-Then run `/mcp`, choose the Connecti5 server and sign in.
-
-### Claude apps
-
-1. Install the Connecti5 plugin from Claude's plugin directory.
+1. Find Connecti5 in Claude's plugin directory and add it.
 2. On the plugin's page, connect the Connecti5 connector.
 3. Sign in with your Connecti5 email and the 6-digit code sent to you.
 
@@ -79,7 +60,7 @@ Claude writes everything else, including meeting briefs and talking points.
 
 ## Sign-in and permissions
 
-- You sign in to Connecti5 through OAuth. The plugin contains no passwords, keys or tokens.
+- You sign in to Connecti5 through OAuth. The plugin contains no sign-in details.
 - Claude works as you, and only with data from your own account.
 - Every change is previewed first. Nothing is saved until you approve it, and deletions need an explicit yes.
 

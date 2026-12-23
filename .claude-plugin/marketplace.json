@@ -1,5 +1,4 @@
 {
-  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
   "name": "connecti5",
   "description": "The Connecti5 plugin for Claude.",
   "owner": {

@@ -10,7 +10,7 @@ body:
     attributes:
       label: Area
       options:
-        - Installing or connecting
+        - Adding or connecting
         - search-my-network
         - prepare-for-meeting
         - save-contacts-and-notes

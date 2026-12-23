@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.2
+
+- Simplifies the setup and contribution guides
+
 ## 1.0.1
 
 - States which features use an AI model other than Claude, and who runs it
