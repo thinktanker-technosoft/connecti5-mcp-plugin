@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.4
+
+- Updates the repository address
+
 ## 1.0.3
 
 - Shortens the README

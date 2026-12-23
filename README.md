@@ -78,7 +78,7 @@ Read the [privacy policy](https://connecti5.com/privacy-policy) and the [terms](
 ## Support
 
 - **Help with your account or the service:** [connecti5.com/contact](https://connecti5.com/contact)
-- **Problems with this plugin:** [open an issue](https://github.com/techadmin-thinktanker/connecti5-mcp-plugin/issues). Leave out personal data.
+- **Problems with this plugin:** [open an issue](https://github.com/thinktanker-technosoft/connecti5-mcp-plugin/issues). Leave out personal data.
 - **Security issues:** report them privately, as described in the [security policy](SECURITY.md).
 
 See the [contributing guide](CONTRIBUTING.md) to suggest a change and the [changelog](CHANGELOG.md) for what's new.

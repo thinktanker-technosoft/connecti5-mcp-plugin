@@ -1,14 +1,14 @@
 {
   "name": "connecti5",
   "displayName": "Connecti5",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "description": "Search and manage your own Connecti5 professional network from Claude: ask who you know, find contacts by name, category or location, and manage meetings and notes.",
   "author": {
     "name": "Thinktanker Technosoft Private Limited",
     "url": "https://thinktanker.com/"
   },
   "homepage": "https://connecti5.com/",
-  "repository": "https://github.com/techadmin-thinktanker/connecti5-mcp-plugin",
+  "repository": "https://github.com/thinktanker-technosoft/connecti5-mcp-plugin",
   "license": "MIT",
   "keywords": ["networking", "contacts", "crm", "meetings", "notes", "referrals"],
   "icon": "./.claude-plugin/icon.png",
